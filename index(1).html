@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WE BUILD Hardware Akhanathi | Umzinto Building Supplies & December Savings</title>
+<style>
+  :root {
+    --brand-blue: #0047AB; --brand-navy: #002366; --brand-yellow: #FFD100;
+    --brand-red: #D9232E; --whatsapp-green: #25D366; --whatsapp-dark: #1DA851;
+    --bg-light: #F4F6F9; --bg-white: #FFFFFF; --text-dark: #1A1D20;
+    --text-muted: #5A626A; --border-color: #E1E5EB;
+    --shadow-sm: 0 2px 6px rgba(0, 35, 102, 0.06);
+    --shadow-md: 0 6px 18px rgba(0, 35, 102, 0.10); --radius: 8px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: var(--bg-light); color: var(--text-dark); line-height: 1.5; padding-bottom: 70px; }
+  a { text-decoration: none; color: inherit; }
+  .utility-bar { background-color: var(--brand-navy); color: #FFF; font-size: 12px; padding: 8px 0; }
+  .container { max-width: 1320px; margin: 0 auto; padding: 0 16px; }
+  .utility-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .utility-left { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .utility-badge { background: var(--brand-yellow); color: var(--brand-navy); font-weight: 800; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; letter-spacing: .4px; }
+  .utility-right { display: flex; align-items: center; gap: 18px; }
+  .utility-right a:hover { text-decoration: underline; color: var(--brand-yellow); }
+  .main-header { background: var(--bg-white); border-bottom: 1px solid var(--border-color); position: sticky; top: 0; z-index: 1000; box-shadow: var(--shadow-sm); }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 14px 16px; }
+  .logo-wrap { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+  .logo-icon { width: 46px; height: 46px; background: var(--brand-navy); border: 3px solid var(--brand-yellow); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--brand-yellow); font-weight: 900; font-size: 18px; }
+  .logo-text h1 { font-size: 20px; font-weight: 900; color: var(--brand-navy); letter-spacing: -.3px; line-height: 1.1; }
+  .logo-text span { display: block; font-size: 11px; font-weight: 700; color: var(--brand-blue); text-transform: uppercase; letter-spacing: .8px; }
+  .search-box { flex: 1; max-width: 560px; display: flex; border: 2px solid var(--brand-blue); border-radius: 6px; overflow: hidden; background: #FFF; }
+  .search-box input { flex: 1; min-width: 0; border: 0; padding: 10px 14px; font-size: 14px; outline: none; }
+  .search-box button { background: var(--brand-blue); color: #FFF; border: 0; padding: 0 18px; font-weight: 700; font-size: 14px; cursor: pointer; }
+  .search-box button:hover { background: var(--brand-navy); }
+  .header-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+  .btn-wa-header { background: var(--whatsapp-green); color: #FFF; font-weight: 700; font-size: 13px; padding: 10px 14px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; }
+  .btn-wa-header:hover { background: var(--whatsapp-dark); }
+  .btn-quote-cart { background: var(--brand-yellow); color: var(--brand-navy); font-weight: 800; font-size: 13px; padding: 10px 14px; border-radius: 6px; border: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+  .cart-count { background: var(--brand-navy); color: #FFF; font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 999px; }
+  .category-nav { background: var(--brand-blue); color: #FFF; }
+  .category-list { display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; padding: 0 16px; }
+  .category-list::-webkit-scrollbar { display: none; }
+  .cat-tab { background: transparent; border: 0; color: #FFF; font-size: 13px; font-weight: 600; padding: 11px 14px; cursor: pointer; white-space: nowrap; border-bottom: 3px solid transparent; }
+  .cat-tab:hover, .cat-tab.active { background: rgba(255,255,255,.12); border-bottom-color: var(--brand-yellow); color: var(--brand-yellow); }
+  .breadcrumb-bar { padding: 12px 0; font-size: 12px; color: var(--text-muted); }
+  .breadcrumb-bar strong { color: var(--brand-navy); }
+  .hero-banner { background: linear-gradient(125deg, var(--brand-navy), var(--brand-blue) 65%, #005CE6); color: #FFF; border-radius: var(--radius); padding: 28px 32px; margin-bottom: 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; box-shadow: var(--shadow-md); border-left: 8px solid var(--brand-yellow); }
+  .hero-content { max-width: 680px; }
+  .hero-tag { display: inline-block; background: var(--brand-red); color: #FFF; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 4px; text-transform: uppercase; letter-spacing: .6px; margin-bottom: 10px; }
+  .hero-content h2 { font-size: 30px; font-weight: 900; line-height: 1.15; margin-bottom: 8px; }
+  .hero-content h2 span { color: var(--brand-yellow); }
+  .hero-content p { font-size: 14px; color: #E6EEF8; margin-bottom: 18px; }
+  .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn-primary-yellow { background: var(--brand-yellow); color: var(--brand-navy); font-weight: 800; font-size: 14px; padding: 12px 20px; border-radius: 6px; display: inline-flex; align-items: center; gap: 8px; }
+  .btn-primary-yellow:hover { transform: translateY(-1px); }
+  .btn-outline-white { border: 2px solid #FFF; color: #FFF; font-weight: 700; font-size: 14px; padding: 10px 18px; border-radius: 6px; display: inline-flex; align-items: center; gap: 8px; }
+  .hero-store-card { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25); border-radius: 8px; padding: 16px 20px; min-width: 260px; font-size: 13px; }
+  .hero-store-card h4 { color: var(--brand-yellow); font-size: 14px; margin-bottom: 8px; text-transform: uppercase; }
+  .hero-store-card div { margin-bottom: 5px; }
+  .catalog-layout { display: grid; grid-template-columns: 260px 1fr; gap: 24px; align-items: start; }
+  .sidebar { background: #FFF; border: 1px solid var(--border-color); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow-sm); }
+  .sidebar-section { border-bottom: 1px solid var(--border-color); padding-bottom: 16px; margin-bottom: 16px; }
+  .sidebar-section:last-child { border: 0; padding-bottom: 0; margin-bottom: 0; }
+  .sidebar-title { font-size: 14px; font-weight: 800; color: var(--brand-navy); text-transform: uppercase; margin-bottom: 12px; display: flex; justify-content: space-between; }
+  .filter-list { list-style: none; }
+  .filter-list li { margin-bottom: 8px; }
+  .filter-btn { width: 100%; text-align: left; background: none; border: 0; font-size: 13px; color: var(--text-dark); padding: 6px 8px; border-radius: 4px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+  .filter-btn:hover, .filter-btn.active { background: #EEF4FC; color: var(--brand-blue); font-weight: 700; }
+  .filter-count { font-size: 11px; background: #E9ECEF; color: var(--text-muted); padding: 1px 6px; border-radius: 10px; }
+  .price-filter-group label { display: flex; align-items: center; gap: 8px; font-size: 13px; margin-bottom: 8px; cursor: pointer; }
+  .grid-toolbar { background: #FFF; border: 1px solid var(--border-color); border-radius: var(--radius); padding: 14px 18px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .grid-toolbar h3 { font-size: 18px; font-weight: 800; color: var(--brand-navy); }
+  .grid-toolbar span { font-size: 13px; color: var(--text-muted); font-weight: 400; }
+  .sort-select { padding: 8px 12px; border: 1px solid var(--border-color); border-radius: 6px; font-size: 13px; background: #FFF; color: var(--text-dark); }
+  .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; }
+  .product-card { background: #FFF; border: 1px solid var(--border-color); border-radius: var(--radius); padding: 16px; display: flex; flex-direction: column; justify-content: space-between; transition: box-shadow .2s, transform .2s; position: relative; }
+  .product-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); border-color: #C2D4EC; }
+  .badge-ribbon { position: absolute; top: 12px; left: 12px; background: var(--brand-red); color: #FFF; font-size: 10px; font-weight: 800; padding: 3px 8px; border-radius: 4px; text-transform: uppercase; }
+  .badge-combo { background: var(--brand-navy); color: var(--brand-yellow); }
+  .product-visual { height: 140px; background: #F8FAFC; border-radius: 6px; margin-bottom: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid #EDF2F7; padding: 12px; text-align: center; }
+  .product-visual svg { width: 48px; height: 48px; stroke: var(--brand-blue); margin-bottom: 6px; }
+  .visual-label, .product-cat { font-size: 11px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; }
+  .product-cat { color: var(--brand-blue); margin-bottom: 4px; }
+  .product-title { font-size: 15px; font-weight: 700; color: var(--text-dark); margin-bottom: 8px; line-height: 1.3; }
+  .product-specs { font-size: 12px; color: var(--text-muted); margin-bottom: 14px; padding-left: 14px; }
+  .product-specs li { margin-bottom: 3px; }
+  .price-block { border-top: 1px solid #F0F2F5; padding-top: 12px; margin-bottom: 12px; }
+  .price-main { font-size: 22px; font-weight: 900; color: var(--brand-navy); }
+  .price-note { font-size: 11px; color: #198754; font-weight: 700; display: block; }
+  .card-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .btn-wa-card { background: var(--whatsapp-green); color: #FFF; font-size: 12px; font-weight: 700; padding: 9px 8px; border-radius: 5px; text-align: center; display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
+  .btn-wa-card:hover { background: var(--whatsapp-dark); }
+  .btn-add-quote { background: #EEF4FC; color: var(--brand-blue); border: 1px solid #C8DCF5; font-size: 12px; font-weight: 700; padding: 9px 8px; border-radius: 5px; cursor: pointer; }
+  .btn-add-quote:hover { background: var(--brand-blue); color: #FFF; }
+  .store-section { background: #FFF; border: 1px solid var(--border-color); border-radius: var(--radius); padding: 28px; margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+  .store-box h4 { font-size: 15px; font-weight: 800; color: var(--brand-navy); margin-bottom: 10px; border-bottom: 2px solid var(--brand-yellow); display: inline-block; padding-bottom: 4px; }
+  .store-box p { font-size: 13px; color: var(--text-muted); margin-bottom: 6px; }
+  .site-footer { background: var(--brand-navy); color: #DCE6F2; padding: 32px 0 24px; margin-top: 40px; font-size: 13px; }
+  .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin-bottom: 24px; }
+  .footer-grid h5 { color: var(--brand-yellow); font-size: 14px; margin-bottom: 12px; text-transform: uppercase; }
+  .footer-grid ul { list-style: none; }
+  .footer-grid li { margin-bottom: 6px; }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,.15); padding-top: 16px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 12px; }
+  .quote-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 2000; justify-content: flex-end; }
+  .quote-modal.open { display: flex; }
+  .quote-drawer { background: #FFF; width: 100%; max-width: 400px; height: 100%; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; overflow-y: auto; }
+  .drawer-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 14px; margin-bottom: 16px; }
+  .close-drawer { background: none; border: 0; font-size: 24px; cursor: pointer; color: var(--text-muted); }
+  .quote-items { flex: 1; overflow-y: auto; }
+  .quote-item-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #F0F2F5; font-size: 13px; gap: 10px; }
+  .remove-item { color: var(--brand-red); background: none; border: 0; font-size: 12px; cursor: pointer; margin-left: 8px; }
+  .drawer-footer { border-top: 2px solid var(--border-color); padding-top: 16px; margin-top: 16px; }
+  .quote-total-row { display: flex; justify-content: space-between; font-size: 18px; font-weight: 900; color: var(--brand-navy); margin-bottom: 14px; }
+  .mobile-sticky-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: #FFF; border-top: 1px solid var(--border-color); padding: 10px 14px; gap: 10px; z-index: 1500; box-shadow: 0 -2px 10px rgba(0,0,0,.08); }
+  .mobile-sticky-bar a { flex: 1; text-align: center; padding: 11px; border-radius: 6px; font-weight: 800; font-size: 13px; }
+  .sticky-call { background: var(--brand-navy); color: #FFF; }
+  .sticky-wa { background: var(--whatsapp-green); color: #FFF; }
+  @media (max-width: 900px) {
+    .catalog-layout { grid-template-columns: 1fr; }
+    .sidebar { display: none; }
+    .header-inner { flex-wrap: wrap; }
+    .search-box { order: 3; max-width: 100%; width: 100%; }
+    .mobile-sticky-bar { display: flex; }
+  }
+  @media (max-width: 600px) {
+    .utility-inner, .utility-left, .utility-right { justify-content: center; }
+    .utility-right { flex-wrap: wrap; gap: 8px 14px; }
+    .header-inner { gap: 12px; }
+    .logo-text h1 { font-size: 16px; }
+    .logo-text span { font-size: 9px; }
+    .logo-icon { width: 40px; height: 40px; }
+    .header-actions { width: 100%; }
+    .header-actions > * { flex: 1; justify-content: center; text-align: center; }
+    .hero-banner { padding: 22px 18px; }
+    .hero-content h2 { font-size: 25px; }
+    .hero-store-card { width: 100%; min-width: 0; }
+    .product-grid { grid-template-columns: 1fr; }
+    .store-section { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="utility-bar"><div class="container utility-inner">
+  <div class="utility-left"><span class="utility-badge">December Savings</span><span>📍 221 Nelson Mandela Road, Umzinto, 4200, KZN</span><span>• Ex Slimline Hardware Umzinto</span></div>
+  <div class="utility-right"><a href="tel:0615331334">📞 Call: 061 533 1334</a><a href="https://wa.me/27615331334" target="_blank" rel="noopener">💬 WhatsApp: +27 61 533 1334</a></div>
+</div></div>
+<header class="main-header">
+  <div class="container header-inner">
+    <a href="#" class="logo-wrap"><div class="logo-icon">WB</div><div class="logo-text"><h1>WE BUILD HARDWARE</h1><span>Akhanathi • Your One-Stop Hardware Store</span></div></a>
+    <div class="search-box"><input type="text" id="searchInput" placeholder="Search cement, roofing sheets, gates, paint, tiles, doors..." onkeyup="filterProducts()"><button onclick="filterProducts()">Search</button></div>
+    <div class="header-actions"><a href="https://wa.me/27615331334?text=Hi%20WE%20BUILD%20Hardware%20Akhanathi,%20I%20would%20like%20to%20enquire%20about%20your%20building%20supplies." target="_blank" rel="noopener" class="btn-wa-header">WhatsApp Order</a><button class="btn-quote-cart" onclick="toggleQuoteDrawer()">My Quote <span class="cart-count" id="quoteBadge">0</span></button></div>
+  </div>
+  <nav class="category-nav"><div class="container category-list" id="categoryTabs">
+    <button class="cat-tab active" data-cat="All" onclick="selectCategory('All', this)">All Specials (18)</button>
+    <button class="cat-tab" data-cat="Building & Roofing" onclick="selectCategory('Building & Roofing', this)">Building & Roofing</button>
+    <button class="cat-tab" data-cat="Gates & Fencing" onclick="selectCategory('Gates & Fencing', this)">Gates & Fencing</button>
+    <button class="cat-tab" data-cat="Doors & Gutters" onclick="selectCategory('Doors & Gutters', this)">Doors & Gutters</button>
+    <button class="cat-tab" data-cat="Paint & Primers" onclick="selectCategory('Paint & Primers', this)">Paint & Primers</button>
+    <button class="cat-tab" data-cat="Tiles & Bathroom" onclick="selectCategory('Tiles & Bathroom', this)">Tiles & Bathroom</button>
+    <button class="cat-tab" data-cat="Electrical & Lighting" onclick="selectCategory('Electrical & Lighting', this)">Electrical & Lighting</button>
+  </div></nav>
+</header>
+<main class="container">
+  <div class="breadcrumb-bar">Home &rsaquo; Umzinto Branch &rsaquo; <strong id="breadcrumbCurrent">December Savings & Building Specials</strong></div>
+  <section class="hero-banner">
+    <div class="hero-content"><span class="hero-tag">Valid Until 16 December 2026 • In-Store & WhatsApp Orders</span><h2>Siyalethela <span>Amaprice Aphansi</span> — Quality Products, Stronger Communities.</h2><p>Shop Umzinto's biggest hardware combos on NPC Cement, Corrugated & IBR Roofing Sheets, Heavy-Duty Sliding Gates, Designer Aluminium Doors, Paints, and Tile Combos.</p>
+      <div class="hero-ctas"><a href="https://wa.me/27615331334?text=Hi%20WE%20BUILD%20Hardware%20Akhanathi,%20please%20assist%20me%20with%20a%20building%20material%20order." target="_blank" rel="noopener" class="btn-primary-yellow">💬 Order Direct on WhatsApp</a><a href="tel:0615331334" class="btn-outline-white">📞 Call Store: 061 533 1334</a></div>
+    </div>
+    <div class="hero-store-card"><h4>Branch Information</h4><div><strong>Store:</strong> WE BUILD Hardware Akhanathi</div><div><strong>Address:</strong> 221 Nelson Mandela Rd, Umzinto</div><div><strong>WhatsApp:</strong> +27 61 533 1334</div><div><strong>Alt Line:</strong> 067 843 2721</div><div><strong>Email:</strong> webuildhardware@gmail.com</div></div>
+  </section>
+  <div class="catalog-layout">
+    <aside class="sidebar">
+      <div class="sidebar-section"><div class="sidebar-title">Departments</div><ul class="filter-list" id="sidebarCategories">
+        <li><button class="filter-btn active" onclick="selectCategory('All')">All Products <span class="filter-count">18</span></button></li>
+        <li><button class="filter-btn" onclick="selectCategory('Building & Roofing')">Building & Roofing <span class="filter-count">4</span></button></li>
+        <li><button class="filter-btn" onclick="selectCategory('Gates & Fencing')">Gates & Fencing <span class="filter-count">4</span></button></li>
+        <li><button class="filter-btn" onclick="selectCategory('Doors & Gutters')">Doors & Gutters <span class="filter-count">2</span></button></li>
+        <li><button class="filter-btn" onclick="selectCategory('Paint & Primers')">Paint & Primers <span class="filter-count">5</span></button></li>
+        <li><button class="filter-btn" onclick="selectCategory('Tiles & Bathroom')">Tiles & Bathroom <span class="filter-count">2</span></button></li>
+        <li><button class="filter-btn" onclick="selectCategory('Electrical & Lighting')">Electrical & Lighting <span class="filter-count">1</span></button></li>
+      </ul></div>
+      <div class="sidebar-section"><div class="sidebar-title">Filter by Price</div><div class="price-filter-group">
+        <label><input type="radio" name="priceRange" value="all" checked onchange="filterProducts()"> All Prices</label>
+        <label><input type="radio" name="priceRange" value="under500" onchange="filterProducts()"> Under R500</label>
+        <label><input type="radio" name="priceRange" value="500to1500" onchange="filterProducts()"> R500 – R1,500</label>
+        <label><input type="radio" name="priceRange" value="over1500" onchange="filterProducts()"> Over R1,500</label>
+      </div></div>
+      <div class="sidebar-section"><div class="sidebar-title">Need Bulk Delivery?</div><p style="font-size:12px;color:var(--text-muted);margin-bottom:10px;">Building a house or renovating in Umzinto & surrounding KZN South Coast? Send your material list on WhatsApp for a fast quote.</p><a href="https://wa.me/27615331334?text=Hi%20WE%20BUILD%20Hardware,%20I%20need%20a%20bulk%20building%20quote." target="_blank" rel="noopener" class="btn-wa-card" style="width:100%;padding:10px;">Send Material List</a></div>
+    </aside>
+    <section><div class="grid-toolbar"><div><h3 id="gridHeading">All December Savings & Specials <span id="itemCount">(18 items)</span></h3></div><div><select class="sort-select" id="sortSelect" onchange="filterProducts()"><option value="featured">Sort by: Featured Specials</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select></div></div><div class="product-grid" id="productGrid"></div></section>
+  </div>
+  <section class="store-section">
+    <div class="store-box"><h4>Visit Our Umzinto Store</h4><p><strong>WE BUILD Hardware Akhanathi</strong> (Ex Slimline Hardware Umzinto)</p><p>221 Nelson Mandela Road, Umzinto, KwaZulu-Natal, 4200</p><p>Follow us on TikTok: <strong>@we.build.akhanathi</strong></p></div>
+    <div class="store-box"><h4>Fast WhatsApp & Phone Orders</h4><p><strong>WhatsApp Desk:</strong> +27 61 533 1334</p><p><strong>Store Telephone:</strong> 061 533 1334 / 067 843 2721</p><p><strong>Email Quotes:</strong> webuildhardware@gmail.com</p></div>
+    <div class="store-box"><h4>Why Contractors Choose Us</h4><p>✓ Full combo deals (Gates, Fencing, Gutters, Painting & Tiles)</p><p>✓ Authentic NPC Cement & top paint brands (Promac, Innova, Alpha)</p><p>✓ Siyalethela Amaprice Aphansi — everyday low hardware pricing</p></div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container"><div class="footer-grid">
+  <div><h5>WE BUILD Hardware Akhanathi</h5><p>Quality Products, Stronger Communities. Your one-stop hardware and building supply store in Umzinto, KZN.</p></div>
+  <div><h5>Popular Departments</h5><ul><li><a href="#" onclick="selectCategory('Building & Roofing');return false;">NPC Cement & Roofing Sheets</a></li><li><a href="#" onclick="selectCategory('Gates & Fencing');return false;">Heavy-Duty Sliding & Farm Gates</a></li><li><a href="#" onclick="selectCategory('Paint & Primers');return false;">Innova, Promac & Alpha Paints</a></li><li><a href="#" onclick="selectCategory('Tiles & Bathroom');return false;">Ivory Tile & Bathroom Combos</a></li></ul></div>
+  <div><h5>Direct Contact</h5><ul><li>📍 221 Nelson Mandela Rd, Umzinto, 4200</li><li>📞 <a href="tel:0615331334">061 533 1334</a> / <a href="tel:0678432721">067 843 2721</a></li><li>💬 <a href="https://wa.me/27615331334" target="_blank" rel="noopener">WhatsApp: +27 61 533 1334</a></li><li>✉️ <a href="mailto:webuildhardware@gmail.com">webuildhardware@gmail.com</a></li></ul></div>
+</div><div class="footer-bottom"><span>© 2026 WE BUILD Hardware Akhanathi (Ex Slimline Hardware Umzinto). All rights reserved.</span><span>December Savings valid until 16 December 2026 while stocks last.</span></div></div></footer>
+<div class="quote-modal" id="quoteModal"><div class="quote-drawer">
+  <div><div class="drawer-header"><h3 style="color:var(--brand-navy);font-size:18px;">Your WhatsApp Quote List</h3><button class="close-drawer" onclick="toggleQuoteDrawer()" aria-label="Close quote list">&times;</button></div><div class="quote-items" id="quoteItemsContainer"><p style="color:var(--text-muted);font-size:13px;">Your quote list is empty. Click "+ Add Quote" on any item to build an order.</p></div></div>
+  <div class="drawer-footer"><div class="quote-total-row"><span>Estimated Total:</span><span id="quoteTotalDisplay">R0.00</span></div><a id="sendQuoteWaBtn" href="https://wa.me/27615331334" target="_blank" rel="noopener" class="btn-wa-card" style="width:100%;padding:13px;font-size:14px;">Send Full Quote via WhatsApp</a></div>
+</div></div>
+<div class="mobile-sticky-bar"><a href="tel:0615331334" class="sticky-call">📞 Call 061 533 1334</a><a href="https://wa.me/27615331334?text=Hi%20WE%20BUILD%20Hardware%20Akhanathi,%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="sticky-wa">💬 WhatsApp Now</a></div>
+<script>
+const products = [
+{id:1,name:"NPC Cement 50kg (Original Black / Original Blue)",category:"Building & Roofing",price:115,priceDisplay:"In-Store Special",badge:"Built To Last",badgeType:"sale",icon:"cement",specs:["NPC Original Black 50kg","NPC Original Blue 50kg","Only In-Store Special — Call/WhatsApp for bulk"]},
+{id:2,name:"Corrugated Iron Roofing Sheets (12ft / 14ft / 16ft)",category:"Building & Roofing",price:99.99,priceDisplay:"From R99.99",badge:"Best Price",badgeType:"sale",icon:"roof",specs:["12 Feet: R99.99 each","14 Feet: R115.00 each","16 Feet: R149.99 each"]},
+{id:3,name:"IBR Roofing Sheets (12ft / 14ft / 16ft)",category:"Building & Roofing",price:139,priceDisplay:"From R139.00",badge:"Quality Roofing",badgeType:"sale",icon:"roof",specs:["12 Feet: R139.00 each","14 Feet: R158.00 each","16 Feet: R179.00 each"]},
+{id:4,name:"Sliding Gate with Track (3MT) — Heavy Duty",category:"Gates & Fencing",price:2999,priceDisplay:"R2,999.00",badge:"Heavy Duty",badgeType:"combo",icon:"gate",specs:["3 Metre Heavy-Duty Steel Frame","Includes Sliding Track","Ready for installation"]},
+{id:5,name:"Galvanised Sliding Gate with Track (3MT)",category:"Gates & Fencing",price:3999,priceDisplay:"R3,999.00",badge:"Rust Resistant",badgeType:"combo",icon:"gate",specs:["3 Metre Galvanised Finish","Includes Heavy-Duty Track","Long-lasting coastal protection"]},
+{id:6,name:"Farmgate / Double Gate",category:"Gates & Fencing",price:1299,priceDisplay:"R1,299.00",badge:"Value Deal",badgeType:"sale",icon:"gate",specs:["Strong tubular steel construction","Ideal for yards & driveways","Best price on quality gates"]},
+{id:7,name:"Complete Fencing Combo Deal",category:"Gates & Fencing",price:999,priceDisplay:"R999.00",badge:"Entire Combo",badgeType:"combo",icon:"fence",specs:["10x Treated Poles + 1x 30m Wire Mesh","1x Pkt U-Nails + 1x Binding Wire","1x Straining Wire included"]},
+{id:8,name:"Designer Aluminium Doors (4 Styles Available)",category:"Doors & Gutters",price:1899,priceDisplay:"R1,899.00",badge:"Designer Range",badgeType:"combo",icon:"door",specs:["Styles: Double Diamond, Bronze Diamond","Mayfair Bronze & Thandi Bronze","Weather-resistant aluminium frame"]},
+{id:9,name:"Complete Gutter Combo (6MT System)",category:"Doors & Gutters",price:399.99,priceDisplay:"R399.99",badge:"Entire Combo",badgeType:"combo",icon:"gutter",specs:["Gutter D-Shape 6mt + Down Pipe 75x3mt","Down Pipe Offset Bend","Gutter Bracket D-Shape & Stop End"]},
+{id:10,name:"Ivory Tile Combo 1 (600x600 Floor Set)",category:"Tiles & Bathroom",price:2099,priceDisplay:"R2,099.00",badge:"Entire Combo",badgeType:"combo",icon:"tile",specs:["10x 600x600 Ivory Tiles + 5x Tile Fix","1x Tile Spacers + 1x 5LT Bonding Liquid","1x 5kg Grout included"]},
+{id:11,name:"Bathroom Specials (Toilet Set, Mixer & Shower Head)",category:"Tiles & Bathroom",price:599,priceDisplay:"From R99.99",badge:"Bathroom Deal",badgeType:"sale",icon:"bath",specs:["Close-Couple Ceramic Toilet Set: R599","Concealed Shower Mixer: R299.99","Shower Head & Arm: R99.99"]},
+{id:12,name:"Innova Hi Hiding PVA 20L",category:"Paint & Primers",price:295,priceDisplay:"R295.00",badge:"Super Special",badgeType:"sale",icon:"paint",specs:["20 Litre Contractor Tub","High opacity interior/exterior PVA","December Paint Savings"]},
+{id:13,name:"Innova Plaster Primer 20L",category:"Paint & Primers",price:550,priceDisplay:"R550.00",badge:"December Savings",badgeType:"sale",icon:"paint",specs:["20 Litre Alkali-Resistant Primer","Ideal for new raw plaster walls","Strong topcoat adhesion"]},
+{id:14,name:"Promac Design Sheen / Matt Paint 20L",category:"Paint & Primers",price:899,priceDisplay:"R899.00",badge:"Top Brand",badgeType:"sale",icon:"paint",specs:["20 Litre Washable Wall Coating","Durable weather-tough finish","Promac trusted quality"]},
+{id:15,name:"Promac Rubber Duck Waterproofing 20L",category:"Paint & Primers",price:1399,priceDisplay:"R1,399.00",badge:"Waterproofing",badgeType:"combo",icon:"paint",specs:["20 Litre Flexible Rubberised Sealer","For roofs, parapets & flashings","UV & rain resistant"]},
+{id:16,name:"Alpha Acrylic PVA 20L Painting Combo Special",category:"Paint & Primers",price:249.99,priceDisplay:"R249.99",badge:"Painting Combo",badgeType:"combo",icon:"paint",specs:["1x Alpha 20LT Acrylic PVA","1x Roller Set (Complete)","1x Paint Brush Set included"]},
+{id:17,name:"Eco LED Floodlights / Spotlights (20W to 100W)",category:"Electrical & Lighting",price:65,priceDisplay:"From R65.00",badge:"Spotlight Special",badgeType:"sale",icon:"light",specs:["20W Eco Spotlight: R65 | 30W: R79","50W Eco Spotlight: R99","100W Eco Spotlight: R245"]},
+{id:18,name:"Custom Building Material & House Combo Quote",category:"Building & Roofing",price:0,priceDisplay:"Custom Quote",badge:"Siyalethela",badgeType:"combo",icon:"cement",specs:["Send your full house plan or material list","Fast pricing on blocks, cement, roof & doors","Direct WhatsApp desk: 061 533 1334"]}
+];
+let currentCategory="All";
+let quoteCart=[];
+function getSvgIcon(type){
+const icons={
+cement:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>',
+roof:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 10l9-7 9 7"/><path d="M4 14l8-6 8 6"/><path d="M4 18l8-6 8 6"/></svg>',
+gate:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="5" width="18" height="13" rx="1"/><path d="M7 5v13M11 5v13M15 5v13M19 5v13M2 19h20"/></svg>',
+fence:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 4v16M10 4v16M16 4v16M20 4v16M2 8h20M2 14h20"/></svg>',
+door:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="1"/><path d="M5 8h14M5 14h14"/><circle cx="16" cy="12" r="1"/></svg>',
+gutter:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 6h18v4H3z"/><path d="M16 10v10"/></svg>',
+tile:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M12 3v18M3 12h18"/></svg>',
+bath:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 12h16v3a5 5 0 01-5 5H9a5 5 0 01-5-5v-3z"/><path d="M6 12V6a2 2 0 012-2h1"/></svg>',
+paint:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="5" y="6" width="14" height="15" rx="2"/><path d="M4 6h16M8 3h8"/></svg>',
+light:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M7 20h10M12 17v3"/></svg>'
+};return icons[type]||icons.cement;
+}
+function renderProducts(list){
+const grid=document.getElementById("productGrid");
+document.getElementById("itemCount").textContent=`(${list.length} items)`;
+grid.innerHTML="";
+list.forEach(item=>{
+const waMessage=encodeURIComponent(`Hi WE BUILD Hardware Akhanathi, I would like to order / enquire about: ${item.name} (${item.priceDisplay}).`);
+const card=document.createElement("div");card.className="product-card";
+card.innerHTML=`<div><span class="badge-ribbon ${item.badgeType==='combo'?'badge-combo':''}">${item.badge}</span><div class="product-visual">${getSvgIcon(item.icon)}<span class="visual-label">${item.category}</span></div><div class="product-cat">${item.category}</div><h4 class="product-title">${item.name}</h4><ul class="product-specs">${item.specs.map(s=>`<li>${s}</li>`).join("")}</ul></div><div><div class="price-block"><div class="price-main">${item.priceDisplay}</div><span class="price-note">✓ Available at Umzinto Branch</span></div><div class="card-actions"><a href="https://wa.me/27615331334?text=${waMessage}" target="_blank" rel="noopener" class="btn-wa-card">💬 WhatsApp</a><button class="btn-add-quote" onclick="addToQuote(${item.id})">+ Add Quote</button></div></div>`;
+grid.appendChild(card);
+});
+}
+function selectCategory(cat){
+currentCategory=cat;
+document.getElementById("breadcrumbCurrent").textContent=cat==="All"?"December Savings & Building Specials":cat;
+document.getElementById("gridHeading").innerHTML=`${cat==="All"?"All December Savings & Specials":cat} <span id="itemCount"></span>`;
+document.querySelectorAll(".cat-tab").forEach(tab=>tab.classList.toggle("active",tab.dataset.cat===cat));
+document.querySelectorAll(".filter-btn").forEach(btn=>btn.classList.toggle("active",btn.textContent.includes(cat==="All"?"All Products":cat)));
+filterProducts();
+}
+function filterProducts(){
+const query=document.getElementById("searchInput").value.toLowerCase().trim();
+const priceFilter=document.querySelector('input[name="priceRange"]:checked').value;
+const sortVal=document.getElementById("sortSelect").value;
+let filtered=products.filter(p=>{
+const matchCat=currentCategory==="All"||p.category===currentCategory;
+const matchQuery=p.name.toLowerCase().includes(query)||p.category.toLowerCase().includes(query)||p.specs.some(s=>s.toLowerCase().includes(query));
+let matchPrice=true;
+if(priceFilter==="under500")matchPrice=p.price>0&&p.price<500;
+if(priceFilter==="500to1500")matchPrice=p.price>=500&&p.price<=1500;
+if(priceFilter==="over1500")matchPrice=p.price>1500;
+return matchCat&&matchQuery&&matchPrice;
+});
+if(sortVal==="low")filtered.sort((a,b)=>a.price-b.price);
+else if(sortVal==="high")filtered.sort((a,b)=>b.price-a.price);
+renderProducts(filtered);
+}
+function addToQuote(id){const product=products.find(p=>p.id===id);if(!product)return;quoteCart.push(product);updateQuoteUI();document.getElementById("quoteModal").classList.add("open");}
+function removeFromQuote(index){quoteCart.splice(index,1);updateQuoteUI();}
+function updateQuoteUI(){
+document.getElementById("quoteBadge").textContent=quoteCart.length;
+const container=document.getElementById("quoteItemsContainer");
+const totalEl=document.getElementById("quoteTotalDisplay");
+const waBtn=document.getElementById("sendQuoteWaBtn");
+if(!quoteCart.length){container.innerHTML='<p style="color:var(--text-muted);font-size:13px;">Your quote list is empty. Click "+ Add Quote" on any item to build an order.</p>';totalEl.textContent="R0.00";waBtn.href="https://wa.me/27615331334";return;}
+let total=0;
+container.innerHTML=quoteCart.map((item,idx)=>{total+=item.price;return `<div class="quote-item-row"><div><strong>${item.name}</strong><br><span style="color:var(--brand-blue);font-size:12px;">${item.priceDisplay}</span></div><button class="remove-item" onclick="removeFromQuote(${idx})">Remove</button></div>`;}).join("");
+totalEl.textContent=`R${total.toLocaleString("en-ZA",{minimumFractionDigits:2,maximumFractionDigits:2})}`;
+const lines=quoteCart.map((item,idx)=>`${idx+1}. ${item.name} (${item.priceDisplay})`).join("\n");
+const msg=`Hi WE BUILD Hardware Akhanathi, please confirm stock and final quote for:\n\n${lines}\n\nEstimated Total: R${total.toFixed(2)}`;
+waBtn.href=`https://wa.me/27615331334?text=${encodeURIComponent(msg)}`;
+}
+function toggleQuoteDrawer(){document.getElementById("quoteModal").classList.toggle("open");}
+document.getElementById("quoteModal").addEventListener("click",event=>{if(event.target.id==="quoteModal")toggleQuoteDrawer();});
+document.addEventListener("keydown",event=>{if(event.key==="Escape")document.getElementById("quoteModal").classList.remove("open");});
+renderProducts(products);
+</script>
+</body>
+</html>
